@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+models/
+android/
+*.bin
+.git/
+*.log
+tsconfig.tsbuildinfo
+ANDROID_APK_GUIDE.md

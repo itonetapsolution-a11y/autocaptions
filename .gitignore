@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build outputs
+.next/
+out/
+build/
+
+# Large offline AI models (keep local only, use GROQ_API_KEY on Vercel)
+models/
+*.bin
+
+# Android Capacitor build artifacts
+android/
+
+# Local env files
+.env
+.env*.local
+
+# Debug / OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+tsconfig.tsbuildinfo
